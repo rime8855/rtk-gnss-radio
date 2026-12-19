@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "bak-footprint") (type "KiCad") (uri "/home/rime/Desktop/kicad-projects/Libraries/bak-footprint.pretty") (options "") (descr ""))
+	(lib (name "rtk") (type "KiCad") (uri "/home/rime/Desktop/kicad-projects/Libraries/rtk.pretty") (options "") (descr ""))
+	(lib (name "radio-868") (type "KiCad") (uri "/home/rime/Desktop/kicad-projects/Libraries/radio-868.pretty") (options "") (descr ""))
+)
